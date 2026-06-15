@@ -5,7 +5,7 @@
 
 <body>
 
-<h2>Add Two Numbers</h2>
+<h2>Calculator Application</h2>
 
 <form action="calculate" method="post">
 
